@@ -136,4 +136,4 @@ pip freeze > requirements.txt
 | Analysis | Group means, proportions, and chi-square tests (`scipy.stats.chi2_contingency`) |
 | Visualization | Static charts with `matplotlib`/`seaborn`; interactive dashboard with `Plotly Dash` |
 
-*This project was completed as a portfolio piece exploring data analysis and visualization techniques using publicly available health survey data.*
+*This project was completed as a portfolio piece exploring data analysis and visualization techniques using publicly available health survey data.*# lgb-health-disparities
