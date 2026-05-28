@@ -4,11 +4,11 @@ import plotly.express as px
 import plotly.graph_objects as go 
 from dash import Dash, dcc, html, Input, Output
 
-df = pd.read_csv("/Users/jdzhang/Desktop/python-projects/lgbtq-health-disparities/data/LLCP2024.csv")
+df = pd.read_csv("/Users/jdzhang/Desktop/python-projects/lgb-health-disparities/data/LLCP2024.csv")
 df_oriented = df[df['orientation_label'].notna()].copy()
 
 my_order = ['Bisexual', 'Something Else', 'Lesbian/Gay', 'Straight']
-lgbtq_palette = {
+lgb_palette = {
   'Straight':"#A8A8A8",
   'Lesbian/Gay':"#E84393",
   'Bisexual':"#9B59B6",
@@ -94,7 +94,7 @@ def make_mental_health_chart():
     y='MENTHLTH',
     title = 'Mean Poor Mental Health Days (Past 30 Days)',
     yaxis_title = 'Mean Days',
-    color_map=lgbtq_palette,
+    color_map=lgb_palette,
     order=my_order
   )
 
@@ -105,7 +105,7 @@ def make_med_cost_chart():
     y='MEDCOST1',
     title="Couldn't See Doctor Due to Cost",
     yaxis_title='% Reporting Cost Barrier',
-    color_map = lgbtq_palette,
+    color_map = lgb_palette,
     order=my_order
   )
 
@@ -116,7 +116,7 @@ def make_pers_doc_chart():
     y='PERSDOC3',
     title='No Personal Doctor',
     yaxis_title="% With No Personal Doctor",
-    color_map=lgbtq_palette,
+    color_map=lgb_palette,
     order=my_order
   )
 
@@ -127,7 +127,7 @@ def make_hiv_chart():
     y='HIVTST7',
     title='Ever Tested for HIV',
     yaxis_title="% Ever Tested",
-    color_map=lgbtq_palette,
+    color_map=lgb_palette,
     order=my_order
   )
 
