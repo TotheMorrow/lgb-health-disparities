@@ -1,4 +1,4 @@
-# 🏳️‍🌈 LGB+ Health Disparities Analysis
+# LGB+ Health Disparities Analysis
 **Data Source:** CDC Behavioral Risk Factor Surveillance System (BRFSS) 2024  
 **Tools:** Python, Pandas, Seaborn, Plotly Dash
 
@@ -132,8 +132,8 @@ pip freeze > requirements.txt
 | Step | Description |
 |---|---|
 | Parsing | Fixed-width ASCII file parsed using `pd.read_fwf()` with column positions from the BRFSS codebook |
-| Cleaning | Missing/refused values recoded to `NaN`; orientation labels harmonized from `SOMALE`/`SOFEMALE` |
+| Cleaning | Missing/refused values recoded to `NaN`; orientation labels combined from `SOMALE`/`SOFEMALE` |
 | Analysis | Group means, proportions, and chi-square tests (`scipy.stats.chi2_contingency`) |
 | Visualization | Static charts with `matplotlib`/`seaborn`; interactive dashboard with `Plotly Dash` |
 
-*This project was completed as a portfolio piece exploring data analysis and visualization techniques using publicly available health survey data.*# lgb-health-disparities
+*This project was completed as a portfolio piece exploring data analysis and visualization techniques using publicly available health survey data.* #lgb-health-disparities
