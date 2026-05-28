@@ -1,0 +1,5 @@
+data/LLCP2024.ASC
+data/LLCP2024.csv
+__pycache__/
+.DS_Store
+*.pyc
